@@ -1,0 +1,42 @@
+# IDEA / JetBrains
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 依赖与本地环境
+node_modules/
+.env
+.env.*
+*.local
+
+# 密钥 / 凭据，绝对不要提交
+*.pem
+*.key
+*secret*
+*credentials*
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
