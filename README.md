@@ -6,10 +6,17 @@ Java 后端转 AI 应用开发的自学记录。每天 2 小时，**按知识点
 
 ## 怎么用
 
-- `课表.md`：知识点进度，只有 `☐ / ◐ / ✅` 三种状态
-- `YYYY-MM-DD/教材.md`：当天知识点，含原理、正确示例、错误示例、典型坑
-- `YYYY-MM-DD/操作及记录.md`：只存讨论后的结论，初始为空，由我写
-- `YYYY-MM-DD/code/`：当天代码
+- `resource/课表.md`：知识点进度，只有 `☐ / ◐ / ✅` 三种状态
+- `YYYY-MM-DD/resource/教材.md`：当天知识点，含原理、正确示例、错误示例、典型坑
+- `YYYY-MM-DD/resource/操作及记录.md`：只存讨论后的结论，初始为空，由我写
+- `YYYY-MM-DD/src/main/java/demo/dayXXXX/`：当天代码
+- `pom.xml`：全仓库唯一 pom，所有日期的代码共用
+
+跑某天的示例：
+
+```
+mvn -q compile exec:java -Dexec.mainClass=demo.day1212.ChatCall
+```
 
 ## 一天的流程
 
