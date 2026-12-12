@@ -38,8 +38,8 @@
                         </goals>
                         <configuration>
                             <sources>
-                                <source>2026-12-12/src/main/java</source>
-                                <source>2026-12-13/src/main/java</source>
+                                <source>2026-12-12/code</source>
+                                <source>2026-12-13/code</source>
                             </sources>
                         </configuration>
                     </execution>
