@@ -70,8 +70,8 @@ public class ChatCall {
         }
         messages.addObject().put("role", "user").put("content", userInput);
 
-        body.put("temperature", 1.2);
-        body.put("max_tokens", 100);
+        body.put("temperature", 0.8);
+        body.put("max_tokens", 800);
         body.put("stream", false);
 
         String payload = MAPPER.writeValueAsString(body);
