@@ -71,7 +71,7 @@ public class ChatCall {
         messages.addObject().put("role", "user").put("content", userInput);
 
         body.put("temperature", 1.2);
-        body.put("max_tokens", 20);
+        body.put("max_tokens", 100);
         body.put("stream", false);
 
         String payload = MAPPER.writeValueAsString(body);
@@ -96,6 +96,8 @@ public class ChatCall {
 
             int code = response.statusCode();
             if (code == 200) {
+                System.err.println("[raw] " + MAPPER.writerWithDefaultPrettyPrinter()
+                        .writeValueAsString(MAPPER.readTree(response.body())));
                 JsonNode root = MAPPER.readTree(response.body());
                 JsonNode usage = root.path("usage");
                 JsonNode choice = root.path("choices").path(0);
