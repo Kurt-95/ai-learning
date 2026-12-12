@@ -15,7 +15,7 @@ Java 后端转 AI 应用开发的自学记录。每天 2 小时，**按知识点
 跑某天的示例：
 
 ```
-mvn -q compile exec:java -Dexec.mainClass=ChatCall
+mvn -q compile exec:java "-Dexec.mainClass=ChatCall"
 ```
 
 ## 一天的流程
