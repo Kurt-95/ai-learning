@@ -24,27 +24,26 @@
 
     <build>
         <plugins>
-            <!-- One pom, many day folders: every day's src/main/java is added as a source root. -->
-            <plugin>
-                <groupId>org.codehaus.mojo</groupId>
-                <artifactId>build-helper-maven-plugin</artifactId>
-                <version>3.4.0</version>
-                <executions>
-                    <execution>
-                        <id>add-day-sources</id>
-                        <phase>generate-sources</phase>
-                        <goals>
-                            <goal>add-source</goal>
-                        </goals>
-                        <configuration>
-                            <sources>
-                                <source>2026-12-12/code</source>
-                                <source>2026-12-13/code</source>
-                            </sources>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
+            <!--
+              One pom, many day folders. When code exists again, re-enable build-helper:
+              <plugin>
+                  <groupId>org.codehaus.mojo</groupId>
+                  <artifactId>build-helper-maven-plugin</artifactId>
+                  <version>3.4.0</version>
+                  <executions>
+                      <execution>
+                          <id>add-day-sources</id>
+                          <phase>generate-sources</phase>
+                          <goals><goal>add-source</goal></goals>
+                          <configuration>
+                              <sources>
+                                  <source>2026-12-14/code</source>
+                              </sources>
+                          </configuration>
+                      </execution>
+                  </executions>
+              </plugin>
+            -->
 
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
